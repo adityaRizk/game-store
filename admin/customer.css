@@ -1,0 +1,161 @@
+    *{
+        margin: 0px;
+        padding: 0px;
+    }
+
+    nav{
+        z-index: 99;
+        position: fixed;
+        left: 0;
+        right: 0;
+        top: 0;
+        padding: 20px 50px;
+        display: flex;
+        background-color: maroon;
+        color: white;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .nav-link{
+        text-decoration: none;
+        color: white;
+    }
+
+    .nav-link:hover{
+        transition: 0.3s;
+        font-size: x-large;
+    }
+
+    ul{
+        align-items: center;
+        font-size: larger;
+        display: flex;
+        gap: 10px;
+        list-style: none;
+    }
+
+    .brand{
+        gap: 20px;
+        font-size: x-large;
+        display: flex;
+        align-items: center;
+    }
+
+
+    .content{
+        margin-top: 120px;
+        display: flex;
+        padding: 0px 50px;
+        gap: 30px;
+        justify-content: space-between;
+    }
+
+    .user{
+        width: 65%;
+    }
+
+    table{
+        text-align: center;
+        width: 100%;
+        border-collapse: collapse;
+                    
+    }
+
+    tr{
+        
+        /* background-color: grey; */
+        border-bottom: 2px solid black;
+    }
+
+    td{
+        height: 50px;
+    }
+    .create{
+        width: 35%;
+        padding: 20px 30px;
+        background-color: whitesmoke;
+    }
+    .create form{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .label{
+        font-weight: bold;
+        font-size: 20px;
+        margin: 15px 0 4px 0;
+    }
+
+    .input{
+        border: 2px grey solid;
+        border-radius: 10px;
+        height: 30px;
+        font-size: 15px;
+    }
+
+    .drop{
+        border-radius: 10px;
+        height: 35px;
+    }
+
+    .button{
+        color: white;
+        font-weight: 600;
+        font-size: medium;
+        margin-top: 15px;
+        height: 30px;
+        border: none;
+        border-radius: 10px;
+        background-color: green;
+    }
+
+    .button-edit, .button-delete{
+        height: 25px;
+        width: 70px;
+        border: none;
+        border-radius: 5px;
+        color: white;
+        font-size: 15px;
+        font-weight: 300;
+        display: inline-block;
+    }
+
+    .button-edit{
+        background-color: blue;
+    }
+
+    .button-delete{
+        background-color: red;
+        text-align: center;
+    }
+
+    .aksi form{
+        background-color: aqua;
+        display: flex;
+
+    }
+
+    .edit{
+        margin: 50px auto;
+        width: 80%;
+        padding: 20px 30px;
+    }
+    .edit form{
+        display: flex;
+        flex-direction: column;
+    }
+    /*
+    .edit form{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .popup-head{
+        display: flex;
+        justify-content: space-between;
+    }
+    .popup-head p{
+        font-size: 20px;
+        font-weight: 600;
+    } */

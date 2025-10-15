@@ -1,0 +1,43 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+nav{
+    z-index: 99;
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    padding: 20px 50px;
+    display: flex;
+    background-color: maroon;
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-link{
+    text-decoration: none;
+    color: white;
+}
+
+.nav-link:hover{
+    transition: 0.3s;
+    font-size: x-large;
+}
+
+ul{
+    align-items: center;
+    font-size: larger;
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+
+.brand{
+    gap: 20px;
+    font-size: x-large;
+    display: flex;
+    align-items: center;
+}
